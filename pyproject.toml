@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rf-passive-toolkit"
+version = "0.1.0"
+description = "Explicit-port Touchstone analysis for RF passives, coupled lines and hybrids"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.24", "scikit-rf>=1.6"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+
+[project.scripts]
+rfpassive = "rf_passive_toolkit.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/QWERT1104/rf-passive-toolkit"
+Issues = "https://github.com/QWERT1104/rf-passive-toolkit/issues"
+
+[tool.setuptools]
+packages = ["rf_passive_toolkit"]
+
