@@ -22,4 +22,3 @@ For a singular common mode, the solver checks that the requested currents are ac
 The CLI writes CSV to stdout or creates a new file with `-o`. Summary rows contain unweighted finite-sample statistics and both finite and total counts. Phase statistics use wrapped values and a linear median. Examine the original sweep when a phase crosses the wrap boundary.
 
 The package does not de-embed fixtures or certify passivity, model validity, or measurement uncertainty. Check the [tests](tests/test_analysis.py) for independent expected values and the [scikit-rf project](https://scikit-rf.org/) for network I/O.
-

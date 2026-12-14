@@ -5,4 +5,3 @@ dist/
 .venv/
 *.csv
 /q-sweeps.png
-

@@ -52,4 +52,3 @@ if __name__ == "__main__":
     save("line", line)
     save("hybrid", hybrid)
     save("differential_hybrid", lambda f: np.kron(hybrid(f), [[.5, -.5], [-.5, .5]]))
-

@@ -23,4 +23,3 @@ Issues = "https://github.com/QWERT1104/rf-passive-toolkit/issues"
 
 [tool.setuptools]
 packages = ["rf_passive_toolkit"]
-

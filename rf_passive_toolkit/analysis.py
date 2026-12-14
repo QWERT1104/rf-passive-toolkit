@@ -154,4 +154,3 @@ def summarize(rows):
         result.append({"metric": name, "finite": len(valid), "total": len(values),
                        "min": lo, "median": med, "max": hi})
     return result
-

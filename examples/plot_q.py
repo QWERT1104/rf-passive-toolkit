@@ -25,4 +25,3 @@ for ax, name, title, color in zip(
     ax.grid(axis="y", color="#dde5e8")
     ax.spines[["right", "top"]].set_visible(False)
 fig.savefig("q-sweeps.png", dpi=150)
-
